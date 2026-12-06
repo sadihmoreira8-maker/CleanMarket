@@ -1,0 +1,7 @@
+1. Importar el SQL mejorado en una base vacía llamada cleanmarket.
+2. Iniciar MySQL en WampServer.
+3. Abrir CMD en esta carpeta.
+4. Ejecutar: python -m pip install -r requirements.txt
+5. Ejecutar: python -m streamlit run dashboard.py
+6. Abrir http://localhost:8501
+Para probar con cleanmarket_prueba, cambiar el nombre de la base en DB y en el texto st.caption.
