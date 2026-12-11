@@ -9,7 +9,7 @@ from sklearn.metrics import silhouette_score
 
 st.set_page_config(page_title="CleanMarket - Dashboard", layout="wide")
 
-DB = dict(host="localhost", port=3306, user="root", password="", database="cleanmarket_prueba")
+DB = dict(host="localhost", port=3306, user="root", password="", database="cleanmarket")
 
 CONSULTA = """
 SELECT v.id_venta, v.fecha, v.metodo_pago, v.id_cliente,
