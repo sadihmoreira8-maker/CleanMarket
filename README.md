@@ -143,3 +143,53 @@ El repositorio contiene:
 CleanMarket integra la gestión de información comercial con técnicas de minería de datos, permitiendo analizar las ventas, identificar asociaciones entre productos y generar agrupamientos para apoyar la toma de decisiones.
 
 Los datos utilizados son simulados con fines académicos, por lo que los resultados no representan el comportamiento de clientes reales.
+
+## Componente 4 - Entrega final
+
+### Preprocesamiento de datos (ETL)
+
+- Verificación de valores nulos y duplicados.
+- Detección de valores atípicos mediante IQR.
+- Codificación One-Hot Encoding.
+- Estandarización mediante StandardScaler.
+
+### Modelos de minería de datos
+
+- Apriori: 50 reglas de asociación con soporte mínimo de 0.01.
+- K-Means: 3 grupos de productos.
+- Evaluación mediante soporte, confianza, lift y coeficiente de silueta.
+- Evaluación de hiperparámetros y estabilidad.
+
+### Prueba de integración
+
+Se registró una venta de prueba desde la aplicación web,
+verificando su almacenamiento y actualización en el
+dashboard conectado a MySQL.
+
+| Indicador | Antes | Después |
+|---|---:|---:|
+| Ventas | 1001 | 1002 |
+| Ingresos | $12070.00 | $12074.50 |
+| Unidades vendidas | 4598 | 4601 |
+| Productos | 24 | 24 |
+
+### Resultados del dashboard actualizado
+
+- Apriori: 50 reglas de asociación.
+- K-Means: 3 grupos de productos.
+- Coeficiente de silueta: 0.342.
+- Conexión con MySQL verificada.
+
+### Cuaderno actualizado
+
+El cuaderno correspondiente al C4 se encuentra en
+la carpeta de minería de datos del repositorio.
+
+### Metodología
+
+El proyecto se desarrolla mediante CRISP-DM,
+integrando la comprensión del negocio, comprensión
+de los datos, preparación, modelado, evaluación
+y despliegue.
+
+Los datos utilizados son simulados con fines académicos.
